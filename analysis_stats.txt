@@ -1,0 +1,2 @@
+Recon: MAE=0.483m, Std=0.410m, N=65
+NuScenes: MAE=3.578m, Std=2.659m, N=25
